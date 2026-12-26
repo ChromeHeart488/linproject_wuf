@@ -1,0 +1,393 @@
+﻿
+== Saved\Logs\Standalone-G1-1-render-0.log ==
+[2026.12.23-23.42.14:752][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.42.14:752][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-23.42.24:796][601]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-23.42.26:304][687]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.23-23.42.26:305][687]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-23.42.26:306][687]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-23.42.26:307][687]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-23.42.26:307][687]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-23.42.26:309][687]LogTemp: Display: G1 checkpoint slot=QA_20720_Dobroi_G1_1_0 revision=1 verified=1
+[2026.12.23-23.42.27:815][773]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.23-23.42.27:816][773]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-23.42.27:816][773]LogTemp: Display: G1 checkpoint slot=QA_20720_Dobroi_G1_1_1 revision=2 verified=0
+[2026.12.23-23.42.27:816][773]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.23-23.42.27:817][773]LogTemp: Display: G1 restore schema=2 revision=1 roster=1 side=0
+[2026.12.23-23.42.27:817][773]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-23.42.27:817][773]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-23.42.27:832][774]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-23.42.27:832][774]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.42.29:318][860]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-23.42.29:319][860]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-23.42.29:319][860]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.23-23.42.29:320][860]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-23.42.29:323][860]LogTemp: Display: G1 checkpoint slot=QA_20720_Dobroi_G1_1_1 revision=2 verified=1
+[2026.12.23-23.42.30:826][947]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.23-23.42.30:826][947]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.23-23.42.30:826][947]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.23-23.42.30:826][947]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-23.42.32:326][ 37]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-23.42.32:327][ 37]LogTemp: Display: G1 restore schema=2 revision=2 roster=1 side=0
+[2026.12.23-23.42.32:327][ 37]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-23.42.32:344][ 38]LogTemp: Display: G1 checkpoint slot=QA_20720_Dobroi_G1_1_0 revision=3 verified=1
+[2026.12.23-23.42.33:826][127]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-23.42.35:326][217]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-23.42.35:327][217]LogTemp: Display: G1 restore schema=2 revision=3 roster=1 side=1
+[2026.12.23-23.42.35:327][217]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.23-23.42.35:776][244]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.23-23.42.35:777][244]LogTemp: Display: G1 restore schema=2 revision=2 roster=1 side=0
+[2026.12.23-23.42.35:777][244]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.23-23.42.35:777][244]LogTemp: Display: G1 restore schema=1 revision=10 roster=1 side=0
+[2026.12.23-23.42.35:777][244]LogTemp: Display: G1CHECK OK schema 1 QA checkpoint read without repeating archive
+[2026.12.23-23.42.38:790][421]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.41:941][610]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.43:691][715]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.45:242][808]LogTemp: Display: G1 checkpoint slot=QA_20720_Dobroi_G1_1_1 revision=11 verified=1
+[2026.12.23-23.42.45:707][836]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.47:575][948]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.49:324][ 53]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.52:442][240]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.54:192][345]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-23.42.54:192][345]LogTemp: Display: G1CHECK OK walk from desk via doorway and back
+[2026.12.23-23.42.54:192][345]LogTemp: Display: G1CHECK FINISH party=1 authority=1 result=OK
+
+== Saved\Logs\Standalone-G1-2-0.log ==
+[2026.12.23-23.41.07:002][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.07:002][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-23.41.12:521][331]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.23-23.41.14:020][421]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.23-23.41.14:021][421]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-23.41.14:022][421]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-23.41.14:023][421]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-23.41.14:023][421]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-23.41.14:024][421]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_0 revision=1 verified=1
+[2026.12.23-23.41.15:520][511]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.23-23.41.15:520][511]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-23.41.15:521][511]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_1 revision=2 verified=0
+[2026.12.23-23.41.15:521][511]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.23-23.41.15:521][511]LogTemp: Display: G1 restore schema=2 revision=1 roster=3 side=0
+[2026.12.23-23.41.15:521][511]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-23.41.15:521][511]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-23.41.15:537][512]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-23.41.15:537][512]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.17:020][601]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-23.41.17:021][601]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-23.41.17:021][601]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.23-23.41.17:023][601]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-23.41.17:024][601]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_1 revision=2 verified=1
+[2026.12.23-23.41.18:520][691]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.23-23.41.18:520][691]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.23-23.41.18:521][691]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.23-23.41.18:521][691]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-23.41.20:020][781]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-23.41.20:021][781]LogTemp: Display: G1 restore schema=2 revision=2 roster=3 side=0
+[2026.12.23-23.41.20:021][781]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-23.41.20:039][782]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_0 revision=3 verified=1
+[2026.12.23-23.41.21:520][871]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-23.41.23:021][961]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-23.41.23:021][961]LogTemp: Display: G1 restore schema=2 revision=3 roster=3 side=3
+[2026.12.23-23.41.23:022][961]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.23-23.41.23:471][988]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.23-23.41.23:472][988]LogTemp: Display: G1 restore schema=2 revision=2 roster=3 side=0
+[2026.12.23-23.41.23:472][988]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.23-23.41.23:472][988]LogTemp: Display: G1CHECK OK restart write after fallback
+[2026.12.23-23.41.23:473][988]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_0 revision=3 verified=1
+[2026.12.23-23.41.24:071][ 24]LogTemp: Display: G1 restore schema=2 revision=3 roster=3 side=0
+[2026.12.23-23.41.24:071][ 24]LogTemp: Display: G1CHECK OK reopen recovered generation
+[2026.12.23-23.41.24:089][ 25]LogTemp: Display: G1 checkpoint slot=QA_6732_Dobroi_G1_2_1 revision=4 verified=1
+[2026.12.23-23.41.24:871][ 72]LogTemp: Display: G1CHECK OK final replicated checkpoint
+[2026.12.23-23.41.24:871][ 72]LogTemp: Display: G1CHECK FINISH party=2 authority=1 result=OK
+
+== Saved\Logs\Standalone-G1-2-1.log ==
+[2026.12.23-23.41.08:968][  7]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.08:968][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.41.14:113][316]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-23.41.15:580][404]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.17:063][493]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-23.41.24:097][915]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-23.41.24:097][915]LogTemp: Display: G1CHECK FINISH party=2 authority=0 result=OK
+
+== Saved\Logs\Standalone-G1-2-handoff-0.log ==
+[2026.12.23-23.41.47:385][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.47:385][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.41.53:404][361]LogTemp: Display: G1CHECK OK host owns console
+[2026.12.23-23.41.55:404][481]LogTemp: Display: G1CHECK OK clients did not steal console
+[2026.12.23-23.41.55:554][490]LogTemp: Display: G1CHECK OK single winner transferred one increment
+[2026.12.23-23.41.55:554][490]LogTemp: Display: G1CHECK OK host took over after client release
+[2026.12.23-23.41.55:558][490]LogTemp: Display: G1CHECK OK host in real doorway
+[2026.12.23-23.41.55:754][502]LogTemp: Display: G1CHECK OK disconnected operator released without closing
+[2026.12.23-23.41.56:254][532]LogTemp: Display: G1CHECK OK straggler retains return path
+[2026.12.23-23.41.56:272][533]LogTemp: Display: G1 checkpoint slot=QA_1036_Dobroi_G1_1_0 revision=1 verified=1
+[2026.12.23-23.41.56:704][559]LogTemp: Display: G1CHECK OK operator recovered after disconnect
+[2026.12.23-23.41.57:704][619]LogTemp: Display: G1CHECK FINISH party=2 authority=1 handoff result=OK
+
+== Saved\Logs\Standalone-G1-2-handoff-1.log ==
+[2026.12.23-23.41.49:833][  6]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.49:833][  6]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.41.55:407][341]LogTemp: Display: G1CHECK OK server rejected busy control
+[2026.12.23-23.41.55:507][347]LogTemp: Display: G1CHECK OK client owns handle and adjusted angle
+[2026.12.23-23.41.55:707][359]LogTemp: Display: G1CHECK OK operator leaving while threshold occupied
+[2026.12.23-23.41.55:707][359]LogTemp: Display: G1CHECK FINISH party=2 authority=0 handoff result=OK
+
+== Saved\Logs\Standalone-G1-4-0.log ==
+[2026.12.23-23.41.27:165][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.27:165][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.23-23.41.32:684][331]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-23.41.32:685][331]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-23.41.32:685][331]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-23.41.32:685][331]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.23-23.41.34:184][421]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.23-23.41.34:185][421]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-23.41.34:186][421]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-23.41.34:187][421]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-23.41.34:187][421]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-23.41.34:188][421]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_0 revision=1 verified=1
+[2026.12.23-23.41.35:684][511]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.23-23.41.35:684][511]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-23.41.35:685][511]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_1 revision=2 verified=0
+[2026.12.23-23.41.35:685][511]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.23-23.41.35:685][511]LogTemp: Display: G1 restore schema=2 revision=1 roster=15 side=0
+[2026.12.23-23.41.35:685][511]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-23.41.35:686][511]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-23.41.35:701][512]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-23.41.35:701][512]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.37:184][601]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-23.41.37:185][601]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-23.41.37:186][601]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.23-23.41.37:187][601]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-23.41.37:188][601]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_1 revision=2 verified=1
+[2026.12.23-23.41.38:684][691]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.23-23.41.38:684][691]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.23-23.41.38:684][691]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.23-23.41.38:684][691]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-23.41.40:185][781]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-23.41.40:185][781]LogTemp: Display: G1 restore schema=2 revision=2 roster=15 side=0
+[2026.12.23-23.41.40:185][781]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-23.41.40:201][782]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_0 revision=3 verified=1
+[2026.12.23-23.41.41:684][871]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-23.41.43:184][961]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-23.41.43:185][961]LogTemp: Display: G1 restore schema=2 revision=3 roster=15 side=15
+[2026.12.23-23.41.43:185][961]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.23-23.41.43:634][988]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.23-23.41.43:635][988]LogTemp: Display: G1 restore schema=2 revision=2 roster=15 side=0
+[2026.12.23-23.41.43:635][988]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.23-23.41.43:635][988]LogTemp: Display: G1CHECK OK restart write after fallback
+[2026.12.23-23.41.43:636][988]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_0 revision=3 verified=1
+[2026.12.23-23.41.44:235][ 24]LogTemp: Display: G1 restore schema=2 revision=3 roster=15 side=0
+[2026.12.23-23.41.44:235][ 24]LogTemp: Display: G1CHECK OK reopen recovered generation
+[2026.12.23-23.41.44:253][ 25]LogTemp: Display: G1 checkpoint slot=QA_18732_Dobroi_G1_4_1 revision=4 verified=1
+[2026.12.23-23.41.45:034][ 72]LogTemp: Display: G1CHECK OK final replicated checkpoint
+[2026.12.23-23.41.45:034][ 72]LogTemp: Display: G1CHECK FINISH party=4 authority=1 result=OK
+
+== Saved\Logs\Standalone-G1-4-1.log ==
+[2026.12.23-23.41.29:487][  8]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.29:487][  8]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.41.34:264][295]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-23.41.35:748][384]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.37:199][471]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-23.41.44:347][900]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-23.41.44:347][900]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+== Saved\Logs\Standalone-G1-4-2.log ==
+[2026.12.23-23.41.29:474][  7]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.29:474][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.41.34:249][294]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-23.41.35:750][384]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.37:300][477]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-23.41.44:333][899]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-23.41.44:333][899]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+== Saved\Logs\Standalone-G1-4-3.log ==
+[2026.12.23-23.41.29:457][  6]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.29:457][  6]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.41.34:267][295]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-23.41.35:751][384]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.37:202][471]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-23.41.44:350][900]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-23.41.44:350][900]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+== Saved\Logs\Standalone-G1-4-handoff-0.log ==
+[2026.12.23-23.42.00:637][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.42.00:637][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.42.06:658][361]LogTemp: Display: G1CHECK OK host owns console
+[2026.12.23-23.42.08:657][481]LogTemp: Display: G1CHECK OK clients did not steal console
+[2026.12.23-23.42.08:807][490]LogTemp: Display: G1CHECK OK single winner transferred one increment
+[2026.12.23-23.42.08:807][490]LogTemp: Display: G1CHECK OK host took over after client release
+[2026.12.23-23.42.08:812][490]LogTemp: Display: G1CHECK OK host in real doorway
+[2026.12.23-23.42.08:957][499]LogTemp: Display: G1CHECK OK disconnected operator released without closing
+[2026.12.23-23.42.09:457][529]LogTemp: Display: G1CHECK OK straggler retains return path
+[2026.12.23-23.42.09:907][556]LogTemp: Display: G1CHECK OK operator recovered after disconnect
+[2026.12.23-23.42.10:907][616]LogTemp: Display: G1CHECK FINISH party=4 authority=1 handoff result=OK
+
+== Saved\Logs\Standalone-G1-4-handoff-1.log ==
+[2026.12.23-23.42.02:875][  7]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.42.02:875][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.42.08:685][356]LogTemp: Display: G1CHECK OK server rejected busy control
+[2026.12.23-23.42.08:952][372]LogTemp: Display: G1CHECK OK operator leaving while threshold occupied
+[2026.12.23-23.42.08:952][372]LogTemp: Display: G1CHECK FINISH party=4 authority=0 handoff result=OK
+
+== Saved\Logs\Standalone-G1-4-handoff-2.log ==
+[2026.12.23-23.42.02:965][  7]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.42.02:965][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.42.08:676][350]LogTemp: Display: G1CHECK OK server rejected busy control
+[2026.12.23-23.42.08:776][356]LogTemp: Display: G1CHECK OK client owns handle and adjusted angle
+[2026.12.23-23.42.09:943][426]LogTemp: Display: G1CHECK OK remaining peer kept aligned frame
+[2026.12.23-23.42.09:943][426]LogTemp: Display: G1CHECK FINISH party=4 authority=0 handoff result=OK
+
+== Saved\Logs\Standalone-G1-4-handoff-3.log ==
+[2026.12.23-23.42.02:965][  7]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.42.02:965][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-23.42.08:676][350]LogTemp: Display: G1CHECK OK server rejected busy control
+[2026.12.23-23.42.09:943][426]LogTemp: Display: G1CHECK OK remaining peer kept aligned frame
+[2026.12.23-23.42.09:943][426]LogTemp: Display: G1CHECK FINISH party=4 authority=0 handoff result=OK
+
+== Saved\Walk-20261224-024118-793\Run.log ==
+[2026.12.23-23.41.20:105][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.20:105][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.41.20:120][  1]LogTemp: Display: G1WALK OK F5 and F9 have no engine debug bindings
+[2026.12.23-23.41.21:557][169]LogTemp: Display: G1WALK 5.60 step=0 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:061][217]LogTemp: Display: G1WALK 7.20 step=1 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:143][224]LogTemp: Display: G1WALK 7.43 step=2 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:207][231]LogTemp: Display: G1WALK 7.67 step=3 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:289][238]LogTemp: Display: G1WALK 7.90 step=4 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:358][245]LogTemp: Display: G1WALK 8.13 step=5 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:448][252]LogTemp: Display: G1WALK 8.37 step=6 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:510][259]LogTemp: Display: G1WALK 8.60 step=7 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:590][266]LogTemp: Display: G1WALK 8.83 step=8 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:653][273]LogTemp: Display: G1WALK 9.07 step=9 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:735][280]LogTemp: Display: G1WALK 9.30 step=10 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.22:797][287]LogTemp: Display: G1WALK 9.53 step=11 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:141][320]LogTemp: Display: G1WALK 10.63 step=12 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:204][327]LogTemp: Display: G1WALK 10.87 step=13 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:285][334]LogTemp: Display: G1WALK 11.10 step=14 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:348][341]LogTemp: Display: G1WALK 11.33 step=15 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:429][348]LogTemp: Display: G1WALK 11.57 step=16 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:492][355]LogTemp: Display: G1WALK 11.80 step=17 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:572][362]LogTemp: Display: G1WALK 12.03 step=18 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:633][369]LogTemp: Display: G1WALK 12.27 step=19 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.23:714][376]LogTemp: Display: G1WALK 12.50 step=20 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.24:135][418]LogTemp: Display: G1WALK OK key and wheel input aligned all marks
+[2026.12.23-23.41.24:135][418]LogTemp: Display: G1WALK 13.90 step=21 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.24:527][457]LogTemp: Display: G1WALK OK space latched
+[2026.12.23-23.41.24:549][458]LogTemp: Display: G1 checkpoint slot=Walk_Dobroi_G1_1_0 revision=1 verified=1
+[2026.12.23-23.41.25:003][496]LogTemp: Display: G1WALK OK space latched
+[2026.12.23-23.41.25:003][496]LogTemp: Display: G1WALK OK F5 manual save and verified readback
+[2026.12.23-23.41.25:003][496]LogTemp: Display: G1WALK 16.50 step=22 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.25:809][574]LogTemp: Display: G1WALK OK overlay from console without archive
+[2026.12.23-23.41.25:809][574]LogTemp: Display: G1WALK 19.10 step=23 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.26:630][668]LogTemp: Display: G1WALK 22.23 step=24 pos=V(X=4020.51, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.27:556][772]LogTemp: Display: G1WALK 25.70 step=25 pos=V(X=4029.88, Y=2740.03, Z=90.15)
+[2026.12.23-23.41.28:184][839]LogTemp: Display: G1WALK 27.93 step=26 pos=V(X=3559.48, Y=2730.20, Z=90.15)
+[2026.12.23-23.41.28:454][868]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-23.41.28:454][868]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.28:499][872]LogTemp: Display: G1WALK 29.03 step=27 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.41.33:496][349]LogTemp: Display: G1 KS-04 knock 16.0
+[2026.12.23-23.41.34:109][408]LogTemp: Display: G1 KS-04 knock 18.0
+[2026.12.23-23.41.34:733][468]LogTemp: Display: G1 KS-04 knock 20.0
+[2026.12.23-23.41.36:252][618]LogTemp: Display: G1WALK OK three knocks and response window
+[2026.12.23-23.41.36:252][618]LogTemp: Display: G1WALK 53.90 step=28 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.41.39:506][939]LogTemp: Display: G1WALK OK optional reply recorded
+[2026.12.23-23.41.39:506][939]LogTemp: Display: G1WALK 64.60 step=29 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.41.40:076][  3]LogTemp: Display: G1 checkpoint slot=Walk_Dobroi_G1_1_1 revision=2 verified=1
+[2026.12.23-23.41.40:198][ 19]LogTemp: Display: G1WALK 67.27 step=30 pos=V(X=3550.02, Y=2224.78, Z=90.15)
+[2026.12.23-23.41.40:492][ 51]LogTemp: Display: G1WALK OK chapter and verified checkpoint
+[2026.12.23-23.41.40:492][ 51]LogTemp: Display: G1WALK 68.33 step=31 pos=V(X=3550.02, Y=2224.78, Z=90.15)
+[2026.12.23-23.41.41:759][188]LogTemp: Display: G1WALK 72.90 step=32 pos=V(X=3550.00, Y=2709.39, Z=90.15)
+[2026.12.23-23.41.42:340][255]LogTemp: Display: G1WALK 75.13 step=33 pos=V(X=4020.49, Y=2719.79, Z=90.15)
+[2026.12.23-23.41.43:269][360]LogTemp: Display: G1WALK 78.63 step=34 pos=V(X=4029.88, Y=3529.72, Z=90.15)
+[2026.12.23-23.41.43:870][427]LogTemp: Display: G1WALK 80.87 step=35 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.41.44:153][457]LogTemp: Display: G1WALK OK round trip via clear opening
+[2026.12.23-23.41.44:153][457]LogTemp: Display: G1WALK 81.87 step=36 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.41.44:897][529]LogTemp: Display: G1WALK OK restored console after return
+[2026.12.23-23.41.44:897][529]LogTemp: Display: G1WALK 84.27 step=37 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.41.45:215][562]LogTemp: Display: G1WALK 85.37 step=38 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.41.45:216][563]LogTemp: Display: G1 restore schema=2 revision=2 roster=1 side=1
+[2026.12.23-23.41.46:274][667]LogTemp: Display: G1WALK OK F9 restored safe viewpoint
+[2026.12.23-23.41.46:301][667]LogTemp: Display: G1WALK 88.87 step=39 pos=V(X=3550.00, Y=2200.00, Z=90.15)
+[2026.12.23-23.41.46:566][727]LogTemp: Display: G1WALK FINISH frames=1333 result=OK
+
+== Saved\Walk-20261224-024151-019\Run.log ==
+[2026.12.23-23.41.52:284][  0]LogTemp: Display: G1 A-Box 6s mono 32000 ready
+[2026.12.23-23.41.52:284][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-23.41.52:298][  1]LogTemp: Display: G1WALK OK F5 and F9 have no engine debug bindings
+[2026.12.23-23.41.53:377][169]LogTemp: Display: G1WALK 5.60 step=0 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.53:746][217]LogTemp: Display: G1WALK 7.20 step=1 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.53:805][224]LogTemp: Display: G1WALK 7.43 step=2 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.53:854][231]LogTemp: Display: G1WALK 7.67 step=3 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.53:914][238]LogTemp: Display: G1WALK 7.90 step=4 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.53:960][245]LogTemp: Display: G1WALK 8.13 step=5 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:018][252]LogTemp: Display: G1WALK 8.37 step=6 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:064][259]LogTemp: Display: G1WALK 8.60 step=7 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:126][266]LogTemp: Display: G1WALK 8.83 step=8 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:175][273]LogTemp: Display: G1WALK 9.07 step=9 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:247][280]LogTemp: Display: G1WALK 9.30 step=10 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:295][287]LogTemp: Display: G1WALK 9.53 step=11 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:555][320]LogTemp: Display: G1WALK 10.63 step=12 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:604][327]LogTemp: Display: G1WALK 10.87 step=13 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:665][334]LogTemp: Display: G1WALK 11.10 step=14 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:713][341]LogTemp: Display: G1WALK 11.33 step=15 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:774][348]LogTemp: Display: G1WALK 11.57 step=16 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:823][355]LogTemp: Display: G1WALK 11.80 step=17 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:882][362]LogTemp: Display: G1WALK 12.03 step=18 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:929][369]LogTemp: Display: G1WALK 12.27 step=19 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.54:991][376]LogTemp: Display: G1WALK 12.50 step=20 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.55:341][418]LogTemp: Display: G1WALK OK key and wheel input aligned all marks
+[2026.12.23-23.41.55:341][418]LogTemp: Display: G1WALK 13.90 step=21 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.55:642][457]LogTemp: Display: G1WALK OK space latched
+[2026.12.23-23.41.55:660][458]LogTemp: Display: G1 checkpoint slot=Walk_Dobroi_G1_1_0 revision=1 verified=1
+[2026.12.23-23.41.55:993][496]LogTemp: Display: G1WALK OK space latched
+[2026.12.23-23.41.55:993][496]LogTemp: Display: G1WALK OK F5 manual save and verified readback
+[2026.12.23-23.41.55:993][496]LogTemp: Display: G1WALK 16.50 step=22 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.56:618][574]LogTemp: Display: G1WALK OK overlay from console without archive
+[2026.12.23-23.41.56:618][574]LogTemp: Display: G1WALK 19.10 step=23 pos=V(X=3550.00, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.57:221][668]LogTemp: Display: G1WALK 22.23 step=24 pos=V(X=4020.51, Y=3540.00, Z=90.15)
+[2026.12.23-23.41.57:863][772]LogTemp: Display: G1WALK 25.70 step=25 pos=V(X=4029.88, Y=2740.03, Z=90.15)
+[2026.12.23-23.41.58:278][839]LogTemp: Display: G1WALK 27.93 step=26 pos=V(X=3559.48, Y=2730.20, Z=90.15)
+[2026.12.23-23.41.58:459][868]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-23.41.58:459][868]LogTemp: Display: G1 KS-04 music voice=1
+[2026.12.23-23.41.58:488][872]LogTemp: Display: G1WALK 29.03 step=27 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.42.02:304][349]LogTemp: Display: G1 KS-04 knock 16.0
+[2026.12.23-23.42.02:806][408]LogTemp: Display: G1 KS-04 knock 18.0
+[2026.12.23-23.42.03:304][468]LogTemp: Display: G1 KS-04 knock 20.0
+[2026.12.23-23.42.04:458][618]LogTemp: Display: G1WALK OK three knocks and response window
+[2026.12.23-23.42.04:458][618]LogTemp: Display: G1WALK 53.90 step=28 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.42.07:047][939]LogTemp: Display: G1WALK OK declined response remains optional
+[2026.12.23-23.42.07:047][939]LogTemp: Display: G1WALK 64.60 step=29 pos=V(X=3550.54, Y=2555.49, Z=90.15)
+[2026.12.23-23.42.07:481][  3]LogTemp: Display: G1 checkpoint slot=Walk_Dobroi_G1_1_1 revision=2 verified=1
+[2026.12.23-23.42.07:568][ 19]LogTemp: Display: G1WALK 67.27 step=30 pos=V(X=3550.02, Y=2224.78, Z=90.15)
+[2026.12.23-23.42.07:773][ 51]LogTemp: Display: G1WALK OK chapter and verified checkpoint
+[2026.12.23-23.42.07:773][ 51]LogTemp: Display: G1WALK 68.33 step=31 pos=V(X=3550.02, Y=2224.78, Z=90.15)
+[2026.12.23-23.42.08:670][188]LogTemp: Display: G1WALK 72.90 step=32 pos=V(X=3550.00, Y=2709.39, Z=90.15)
+[2026.12.23-23.42.09:093][255]LogTemp: Display: G1WALK 75.13 step=33 pos=V(X=4020.49, Y=2719.79, Z=90.15)
+[2026.12.23-23.42.09:774][360]LogTemp: Display: G1WALK 78.63 step=34 pos=V(X=4029.88, Y=3529.72, Z=90.15)
+[2026.12.23-23.42.10:210][427]LogTemp: Display: G1WALK 80.87 step=35 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.42.10:403][457]LogTemp: Display: G1WALK OK round trip via clear opening
+[2026.12.23-23.42.10:403][457]LogTemp: Display: G1WALK 81.87 step=36 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.42.11:034][529]LogTemp: Display: G1WALK OK restored console after return
+[2026.12.23-23.42.11:034][529]LogTemp: Display: G1WALK 84.27 step=37 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.42.11:270][562]LogTemp: Display: G1WALK 85.37 step=38 pos=V(X=3559.49, Y=3539.80, Z=90.15)
+[2026.12.23-23.42.11:272][563]LogTemp: Display: G1 restore schema=2 revision=2 roster=1 side=1
+[2026.12.23-23.42.11:948][667]LogTemp: Display: G1WALK OK F9 restored safe viewpoint
+[2026.12.23-23.42.11:979][667]LogTemp: Display: G1WALK 88.87 step=39 pos=V(X=3550.00, Y=2200.00, Z=90.15)
+[2026.12.23-23.42.12:195][727]LogTemp: Display: G1WALK FINISH frames=1333 result=OK

@@ -1,0 +1,110 @@
+== G1-1-render-0.log ==
+[2026.12.23-20.35.12:043][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-20.35.22:278][458]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-20.35.22:278][458]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-20.35.22:278][458]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-20.35.22:278][458]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-20.35.22:278][458]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-20.35.23:983][510]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-20.35.23:983][510]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-20.35.23:983][510]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-20.35.23:984][510]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-20.35.25:489][578]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-20.35.25:489][578]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-20.35.25:489][578]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-20.35.25:506][579]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-20.35.26:997][646]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-20.35.26:997][646]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-20.35.26:998][646]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-20.35.28:502][713]LogTemp: Display: G1CHECK OK capsule in threshold
+[2026.12.23-20.35.28:503][713]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-20.35.30:007][784]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-20.35.30:008][784]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-20.35.31:536][855]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-20.35.33:041][924]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-20.35.36:034][ 56]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.39:178][198]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.40:944][277]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.42:808][362]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.44:670][448]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.46:442][531]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.49:550][673]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.51:305][755]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.23-20.35.51:305][755]LogTemp: Display: G1CHECK OK walk from desk via doorway and back
+[2026.12.23-20.35.51:305][755]LogTemp: Display: G1CHECK FINISH party=1 authority=1 result=OK
+== G1-2-0.log ==
+[2026.12.23-20.35.26:443][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-20.35.35:448][408]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.23-20.35.36:950][476]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-20.35.36:950][476]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-20.35.36:951][476]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-20.35.36:952][476]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-20.35.38:454][545]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-20.35.38:455][545]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-20.35.38:455][545]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-20.35.38:483][546]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-20.35.39:968][612]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-20.35.39:968][612]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-20.35.39:969][612]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-20.35.41:473][678]LogTemp: Display: G1CHECK OK capsule in threshold
+[2026.12.23-20.35.41:473][678]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-20.35.42:978][746]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-20.35.42:979][746]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-20.35.44:484][817]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-20.35.45:993][888]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-20.35.45:993][888]LogTemp: Display: G1CHECK FINISH party=2 authority=1 result=OK
+== G1-2-1.log ==
+[2026.12.23-20.35.35:415][  6]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-20.35.37:043][ 81]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-20.35.40:077][217]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-20.35.43:087][352]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-20.35.43:087][352]LogTemp: Display: G1CHECK FINISH party=2 authority=0 result=OK
+== G1-4-0.log ==
+[2026.12.23-20.35.46:573][  0]LogTemp: Display: G1 POST06 ready, authority=1 class=BP_Post06_C
+[2026.12.23-20.35.57:300][478]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.23-20.35.57:300][478]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.23-20.35.57:301][478]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.23-20.35.57:301][478]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.23-20.35.57:301][478]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.23-20.35.57:301][478]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.23-20.35.58:805][545]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.23-20.35.58:805][545]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.23-20.35.58:805][545]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.23-20.35.58:806][545]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.23-20.36.00:334][614]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.23-20.36.00:334][614]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.23-20.36.00:335][614]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.23-20.36.00:350][615]LogTemp: Display: G1 KS-04 first approach
+[2026.12.23-20.36.01:863][682]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.23-20.36.01:863][682]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.23-20.36.01:864][682]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.23-20.36.03:376][749]LogTemp: Display: G1CHECK OK capsule in threshold
+[2026.12.23-20.36.03:376][749]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.23-20.36.04:889][816]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.23-20.36.04:889][816]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.23-20.36.06:407][886]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.23-20.36.07:907][956]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.23-20.36.07:907][956]LogTemp: Display: G1CHECK FINISH party=4 authority=1 result=OK
+== G1-4-1.log ==
+[2026.12.23-20.35.54:398][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-20.35.58:896][211]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-20.36.01:971][351]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-20.36.04:980][487]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-20.36.04:980][487]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+== G1-4-2.log ==
+[2026.12.23-20.35.56:494][ 11]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-20.35.58:880][117]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-20.36.01:971][258]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-20.36.04:980][394]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-20.36.04:980][394]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+== G1-4-3.log ==
+[2026.12.23-20.35.57:331][  7]LogTemp: Display: G1 POST06 ready, authority=0 class=BP_Post06_C
+[2026.12.23-20.35.58:880][ 77]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.23-20.36.01:971][218]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.23-20.36.04:980][354]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.23-20.36.04:980][354]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK

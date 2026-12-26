@@ -1,0 +1,245 @@
+Standalone-Range-G1-1-render-0.log
+[2026.12.24-13.02.26:065][103]LogTemp: Display: G1CHECK OK one holder, mixed chambers, six rounds
+[2026.12.24-13.02.26:921][140]LogTemp: Display: G1CHECK OK aim input
+[2026.12.24-13.02.27:356][157]LogTemp: Display: G1CHECK OK slug flight, gravity, swept hit and swing
+[2026.12.24-13.02.28:198][197]LogTemp: Display: G1CHECK OK nine separate impacts
+[2026.12.24-13.02.28:804][222]LogTemp: Display: G1CHECK OK empty chambers retained
+[2026.12.24-13.02.29:362][247]LogTemp: Display: G1CHECK OK no automatic reload
+[2026.12.24-13.02.30:537][302]LogTemp: Display: G1CHECK OK manual load with breech open
+[2026.12.24-13.02.30:907][319]LogTemp: Display: G1CHECK OK extraction restores same shell
+[2026.12.24-13.02.32:177][377]LogTemp: Display: G1CHECK OK manual selection and mixed reload
+[2026.12.24-13.02.33:821][449]LogTemp: Display: G1CHECK OK drop within reach
+[2026.12.24-13.02.34:378][474]LogTemp: Display: G1CHECK OK pickup preserves chambers
+[2026.12.24-13.02.35:262][515]LogTemp: Display: G1CHECK OK second buckshot stops at wall
+[2026.12.24-13.02.35:925][546]LogTemp: Display: G1CHECK OK both second loads consumed
+[2026.12.24-13.02.37:967][640]LogTemp: Display: G1CHECK OK last two cartridges in chambers, none in reserve
+[2026.12.24-13.02.40:411][754]LogTemp: Display: G1CHECK OK all six used, no seventh shot, thirty projectile collisions
+[2026.12.24-13.02.40:969][779]LogTemp: Display: G1CHECK OK new training series
+[2026.12.24-13.02.40:969][779]LogTemp: Display: G1CHECK FINISH range party=1 authority=1 step=35 fired=30 blocked=30 hits=0 drop=2.219 result=OK
+
+Standalone-Range-G1-2-0.log
+[2026.12.24-13.02.05:425][210]LogTemp: Display: G1CHECK OK one holder, mixed chambers, six rounds
+[2026.12.24-13.02.06:260][250]LogTemp: Display: G1CHECK OK aim input
+[2026.12.24-13.02.06:707][271]LogTemp: Display: G1CHECK OK slug flight, gravity, swept hit and swing
+[2026.12.24-13.02.08:550][357]LogTemp: Display: G1CHECK OK client fired and disconnected without duplication
+[2026.12.24-13.02.09:109][384]LogTemp: Display: G1CHECK OK empty chambers retained
+[2026.12.24-13.02.09:667][411]LogTemp: Display: G1CHECK OK no automatic reload
+[2026.12.24-13.02.10:877][469]LogTemp: Display: G1CHECK OK manual load with breech open
+[2026.12.24-13.02.11:235][486]LogTemp: Display: G1CHECK OK extraction restores same shell
+[2026.12.24-13.02.12:519][548]LogTemp: Display: G1CHECK OK manual selection and mixed reload
+[2026.12.24-13.02.14:160][627]LogTemp: Display: G1CHECK OK drop within reach
+[2026.12.24-13.02.14:719][654]LogTemp: Display: G1CHECK OK pickup preserves chambers
+[2026.12.24-13.02.15:584][696]LogTemp: Display: G1CHECK OK second buckshot stops at wall
+[2026.12.24-13.02.16:235][727]LogTemp: Display: G1CHECK OK both second loads consumed
+[2026.12.24-13.02.18:270][825]LogTemp: Display: G1CHECK OK last two cartridges in chambers, none in reserve
+[2026.12.24-13.02.20:684][941]LogTemp: Display: G1CHECK OK all six used, no seventh shot, thirty projectile collisions
+[2026.12.24-13.02.21:240][968]LogTemp: Display: G1CHECK OK new training series
+[2026.12.24-13.02.21:240][968]LogTemp: Display: G1CHECK FINISH range party=2 authority=1 step=35 fired=30 blocked=30 hits=0 drop=2.489 result=OK
+
+Standalone-Range-G1-2-1.log
+[2026.12.24-13.02.07:417][208]LogTemp: Display: G1CHECK OK shared drop and remaining cartridge
+[2026.12.24-13.02.08:532][260]LogTemp: Display: G1CHECK OK second shooter sees replicated impacts
+[2026.12.24-13.02.08:532][260]LogTemp: Display: G1CHECK FINISH range party=2 authority=0 step=3 fired=0 blocked=0 hits=10 drop=0.000 result=OK
+
+Standalone-Range-G1-4-0.log
+[2026.12.24-13.01.43:284][203]LogTemp: Display: G1CHECK OK one holder, mixed chambers, six rounds
+[2026.12.24-13.01.44:144][244]LogTemp: Display: G1CHECK OK aim input
+[2026.12.24-13.01.44:580][265]LogTemp: Display: G1CHECK OK slug flight, gravity, swept hit and swing
+[2026.12.24-13.01.46:431][354]LogTemp: Display: G1CHECK OK client fired and disconnected without duplication
+[2026.12.24-13.01.46:993][381]LogTemp: Display: G1CHECK OK empty chambers retained
+[2026.12.24-13.01.47:553][408]LogTemp: Display: G1CHECK OK no automatic reload
+[2026.12.24-13.01.48:721][464]LogTemp: Display: G1CHECK OK manual load with breech open
+[2026.12.24-13.01.49:078][481]LogTemp: Display: G1CHECK OK extraction restores same shell
+[2026.12.24-13.01.50:359][543]LogTemp: Display: G1CHECK OK manual selection and mixed reload
+[2026.12.24-13.01.52:006][622]LogTemp: Display: G1CHECK OK drop within reach
+[2026.12.24-13.01.52:568][649]LogTemp: Display: G1CHECK OK pickup preserves chambers
+[2026.12.24-13.01.53:441][691]LogTemp: Display: G1CHECK OK second buckshot stops at wall
+[2026.12.24-13.01.54:094][722]LogTemp: Display: G1CHECK OK both second loads consumed
+[2026.12.24-13.01.56:117][819]LogTemp: Display: G1CHECK OK last two cartridges in chambers, none in reserve
+[2026.12.24-13.01.58:550][937]LogTemp: Display: G1CHECK OK all six used, no seventh shot, thirty projectile collisions
+[2026.12.24-13.01.59:109][964]LogTemp: Display: G1CHECK OK new training series
+[2026.12.24-13.01.59:109][964]LogTemp: Display: G1CHECK FINISH range party=4 authority=1 step=35 fired=30 blocked=30 hits=0 drop=2.435 result=OK
+
+Standalone-Range-G1-4-1.log
+[2026.12.24-13.01.45:281][212]LogTemp: Display: G1CHECK OK shared drop and remaining cartridge
+[2026.12.24-13.01.46:414][266]LogTemp: Display: G1CHECK OK second shooter sees replicated impacts
+[2026.12.24-13.01.46:414][266]LogTemp: Display: G1CHECK FINISH range party=4 authority=0 step=3 fired=0 blocked=0 hits=10 drop=0.000 result=OK
+
+Standalone-Range-G1-4-2.log
+[2026.12.24-13.01.45:915][239]LogTemp: Display: G1CHECK OK observer sees second shooter and spent cartridges
+[2026.12.24-13.01.46:011][244]LogTemp: Display: G1CHECK OK observer sees slug and all nine pellet hits
+[2026.12.24-13.01.46:011][244]LogTemp: Display: G1CHECK FINISH range party=4 authority=0 step=1 fired=0 blocked=0 hits=10 drop=0.000 result=OK
+
+Standalone-Range-G1-4-3.log
+[2026.12.24-13.01.45:915][238]LogTemp: Display: G1CHECK OK observer sees second shooter and spent cartridges
+[2026.12.24-13.01.46:011][243]LogTemp: Display: G1CHECK OK observer sees slug and all nine pellet hits
+[2026.12.24-13.01.46:011][243]LogTemp: Display: G1CHECK FINISH range party=4 authority=0 step=1 fired=0 blocked=0 hits=10 drop=0.000 result=OK
+
+Standalone-G1-1-render-0.log
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.24-13.01.52:160][498]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.24-13.01.52:161][498]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.24-13.01.53:673][567]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.24-13.01.53:673][567]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.24-13.01.53:674][567]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.24-13.01.53:675][567]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.24-13.01.53:676][567]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.24-13.01.55:184][636]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.24-13.01.55:184][636]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.24-13.01.55:185][636]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.24-13.01.55:185][636]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.24-13.01.55:185][636]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.24-13.01.56:705][704]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.24-13.01.56:706][704]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.24-13.01.56:707][704]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.24-13.01.56:708][704]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.24-13.01.58:221][772]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.24-13.01.58:221][772]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.24-13.01.58:221][772]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.24-13.01.58:221][772]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.24-13.01.59:733][844]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.24-13.01.59:734][844]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.24-13.02.01:238][914]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.24-13.02.02:742][984]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.24-13.02.02:742][984]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.24-13.02.03:207][  6]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.24-13.02.03:209][  6]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.24-13.02.03:209][  6]LogTemp: Display: G1CHECK OK schema 1 QA checkpoint read without repeating archive
+[2026.12.24-13.02.06:213][144]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.09:372][292]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.11:142][376]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.13:185][471]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.15:044][558]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.16:795][640]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.19:926][788]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.21:689][871]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-13.02.21:689][871]LogTemp: Display: G1CHECK OK walk from desk via doorway and back
+[2026.12.24-13.02.21:689][871]LogTemp: Display: G1CHECK FINISH party=1 authority=1 result=OK
+
+Standalone-G1-2-0.log
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.24-13.02.29:455][292]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.24-13.02.30:956][364]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.24-13.02.30:956][364]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.24-13.02.30:958][364]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.24-13.02.30:959][364]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.24-13.02.30:959][364]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.24-13.02.32:459][436]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.24-13.02.32:460][436]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.24-13.02.32:460][436]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.24-13.02.32:461][436]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.24-13.02.32:461][436]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.24-13.02.33:961][507]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.24-13.02.33:963][507]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.24-13.02.33:963][507]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.24-13.02.33:964][507]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.24-13.02.35:464][579]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.24-13.02.35:464][579]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.24-13.02.35:464][579]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.24-13.02.35:464][579]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.24-13.02.36:976][651]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.24-13.02.36:977][651]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.24-13.02.38:479][723]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.24-13.02.39:994][794]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.24-13.02.39:995][794]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.24-13.02.40:459][816]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.24-13.02.40:460][816]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.24-13.02.40:461][816]LogTemp: Display: G1CHECK OK restart write after fallback
+[2026.12.24-13.02.41:063][845]LogTemp: Display: G1CHECK OK reopen recovered generation
+[2026.12.24-13.02.41:884][884]LogTemp: Display: G1CHECK OK final replicated checkpoint
+[2026.12.24-13.02.41:884][884]LogTemp: Display: G1CHECK FINISH party=2 authority=1 result=OK
+
+Standalone-G1-2-1.log
+[2026.12.24-13.02.30:986][269]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.24-13.02.34:068][416]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.24-13.02.41:108][751]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.24-13.02.41:108][751]LogTemp: Display: G1CHECK FINISH party=2 authority=0 result=OK
+
+Standalone-G1-4-0.log
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.24-13.02.49:579][292]LogTemp: Display: G1CHECK OK second operator rejected
+[2026.12.24-13.02.51:095][364]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.24-13.02.51:095][364]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.24-13.02.51:097][364]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.24-13.02.51:098][364]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.24-13.02.51:098][364]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.24-13.02.52:594][434]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.24-13.02.52:595][434]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.24-13.02.52:595][434]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.24-13.02.52:596][434]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.24-13.02.52:596][434]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.24-13.02.54:095][505]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.24-13.02.54:096][505]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.24-13.02.54:096][505]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.24-13.02.54:098][505]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.24-13.02.55:611][577]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.24-13.02.55:611][577]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.24-13.02.55:611][577]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.24-13.02.55:611][577]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.24-13.02.57:124][648]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.24-13.02.57:125][648]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.24-13.02.58:640][720]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.24-13.03.00:141][791]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.24-13.03.00:142][791]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.24-13.03.00:604][813]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.24-13.03.00:605][813]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.24-13.03.00:606][813]LogTemp: Display: G1CHECK OK restart write after fallback
+[2026.12.24-13.03.01:207][841]LogTemp: Display: G1CHECK OK reopen recovered generation
+[2026.12.24-13.03.02:027][880]LogTemp: Display: G1CHECK OK final replicated checkpoint
+[2026.12.24-13.03.02:028][880]LogTemp: Display: G1CHECK FINISH party=4 authority=1 result=OK
+
+Standalone-G1-4-1.log
+[2026.12.24-13.02.51:126][263]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.24-13.02.54:186][410]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.24-13.03.01:268][747]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.24-13.03.01:268][747]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+Standalone-G1-4-2.log
+[2026.12.24-13.02.51:126][262]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.24-13.02.54:124][405]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.24-13.03.01:330][748]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.24-13.03.01:330][748]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+Standalone-G1-4-3.log
+[2026.12.24-13.02.51:126][262]LogTemp: Display: G1CHECK OK client shared marks and blocked wall
+[2026.12.24-13.02.54:186][408]LogTemp: Display: G1CHECK OK client single open passage
+[2026.12.24-13.03.01:330][747]LogTemp: Display: G1CHECK OK client group checkpoint
+[2026.12.24-13.03.01:330][747]LogTemp: Display: G1CHECK FINISH party=4 authority=0 result=OK
+
+Bootstrap.log
+[2026.12.24-13.02.11:886][105]LogTemp: Display: G1CHECK OK one holder, mixed chambers, six rounds
+[2026.12.24-13.02.12:738][142]LogTemp: Display: G1CHECK OK aim input
+[2026.12.24-13.02.13:185][159]LogTemp: Display: G1CHECK OK slug flight, gravity, swept hit and swing
+[2026.12.24-13.02.14:021][198]LogTemp: Display: G1CHECK OK nine separate impacts
+[2026.12.24-13.02.14:624][223]LogTemp: Display: G1CHECK OK empty chambers retained
+[2026.12.24-13.02.15:180][249]LogTemp: Display: G1CHECK OK no automatic reload
+[2026.12.24-13.02.16:360][304]LogTemp: Display: G1CHECK OK manual load with breech open
+[2026.12.24-13.02.16:717][321]LogTemp: Display: G1CHECK OK extraction restores same shell
+[2026.12.24-13.02.17:976][381]LogTemp: Display: G1CHECK OK manual selection and mixed reload
+[2026.12.24-13.02.19:602][454]LogTemp: Display: G1CHECK OK drop within reach
+[2026.12.24-13.02.20:159][480]LogTemp: Display: G1CHECK OK pickup preserves chambers
+[2026.12.24-13.02.21:025][520]LogTemp: Display: G1CHECK OK second buckshot stops at wall
+[2026.12.24-13.02.21:677][551]LogTemp: Display: G1CHECK OK both second loads consumed
+[2026.12.24-13.02.23:696][643]LogTemp: Display: G1CHECK OK last two cartridges in chambers, none in reserve
+[2026.12.24-13.02.26:127][757]LogTemp: Display: G1CHECK OK all six used, no seventh shot, thirty projectile collisions
+[2026.12.24-13.02.26:689][784]LogTemp: Display: G1CHECK OK new training series
+[2026.12.24-13.02.26:689][784]LogTemp: Display: G1CHECK FINISH range party=1 authority=1 step=35 fired=30 blocked=30 hits=0 drop=2.152 result=OK

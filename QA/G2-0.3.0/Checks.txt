@@ -1,0 +1,1062 @@
+Standalone-G2-1-H0-render-0.log
+[2026.12.24-17.37.19:204][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.19:246][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.21:244][ 33]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.21:244][ 33]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.21:381][ 34]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.21:381][ 34]LogTemp: Display: G2 KS-01 roster=1 level=1
+[2026.12.24-17.37.21:993][ 50]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.51:060][427]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.37.51:593][429]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:712][430]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:729][431]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:745][432]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:769][433]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:788][434]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:816][435]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:833][436]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:862][437]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:880][438]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.51:919][439]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:058][440]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:084][441]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:101][442]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:224][443]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:396][444]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:566][445]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.56:076][507]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.37.56:076][507]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.37.56:076][507]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.37.56:542][509]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.37.56:542][509]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.37.57:009][511]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.06:193][574]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.09:953][605]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.22:940][834]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.22:940][834]LogTemp: Display: G2 KS-03 glass hero=0
+[2026.12.24-17.38.23:570][843]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.35:197][258]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.38.55:374][182]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.38.55:374][182]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.38.55:978][209]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.38.56:272][223]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.38.56:564][236]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.38.57:088][260]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.38.57:106][261]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.38.57:384][273]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.39.05:895][665]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.39.06:191][679]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.08:033][764]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.08:697][795]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.09:362][826]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.09:827][845]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.09:827][845]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.11:137][906]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=0 step=49 time=111.16 result=OK
+
+Standalone-G2-1-H1-0.log
+[2026.12.24-17.37.52:353][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.52:366][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.54:194][109]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.54:194][109]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.54:211][109]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.54:211][109]LogTemp: Display: G2 KS-01 roster=2 level=1
+[2026.12.24-17.37.54:860][139]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.01:309][446]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.38.01:591][460]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:620][461]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:637][462]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:653][463]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:682][464]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:699][465]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:715][466]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:745][467]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:761][468]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:791][469]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:808][470]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:838][471]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:854][472]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:871][473]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:900][474]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:916][475]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:933][476]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:962][477]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:979][478]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:995][479]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:024][480]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:041][481]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:058][482]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:086][483]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:103][484]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:120][485]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:149][486]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:165][487]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:182][488]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:210][489]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:227][490]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:243][491]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:272][492]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:289][493]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:306][494]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:335][495]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:351][496]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:368][497]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:397][498]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:414][499]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:430][500]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:459][501]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:476][502]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:492][503]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:520][504]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:537][505]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:554][506]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:583][507]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:599][508]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:616][509]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:648][511]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.02:662][511]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.05:818][657]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.38.05:818][657]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.38.05:926][662]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.38.06:376][684]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.38.06:376][684]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.38.06:732][700]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.15:826][122]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.19:679][306]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.32:633][910]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.32:633][910]LogTemp: Display: G2 KS-03 glass hero=1
+[2026.12.24-17.38.33:145][934]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.44:640][485]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.39.04:846][449]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.39.04:846][449]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.39.05:464][478]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.39.06:347][521]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.39.06:642][535]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.39.07:152][559]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.39.07:169][560]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.39.07:432][573]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.39.15:913][977]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.39.16:208][991]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.18:064][ 79]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.18:732][111]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.19:409][143]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.19:887][165]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.19:887][165]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.21:203][228]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=1 step=49 time=88.82 result=OK
+
+Standalone-G2-1-H2-0.log
+[2026.12.24-17.37.48:095][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.48:107][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.49:935][108]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.49:935][108]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.49:952][109]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.49:952][109]LogTemp: Display: G2 KS-01 roster=4 level=1
+[2026.12.24-17.37.50:604][140]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.57:083][449]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.37.57:378][463]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:394][464]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:411][465]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:440][466]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:457][467]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:473][468]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:502][469]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:519][470]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:535][471]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:564][472]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:581][473]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:598][474]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:626][475]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:643][476]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:659][477]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:688][478]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:705][479]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:721][480]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:750][481]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:767][482]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:783][483]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:813][484]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:829][485]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:846][486]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:875][487]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:891][488]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:908][489]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:937][490]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:953][491]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:970][492]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.57:998][493]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:015][494]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:032][495]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:061][496]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:078][497]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:094][498]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:123][499]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:140][500]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:156][501]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:185][502]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:202][503]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:219][504]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:248][505]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:264][506]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:281][507]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:310][508]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:327][509]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:343][510]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:373][511]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:389][512]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:405][513]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:434][514]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.01:607][665]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.38.01:607][665]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.38.01:699][669]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.38.02:180][693]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.38.02:180][693]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.38.02:536][709]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.11:643][137]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.15:501][315]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.28:385][918]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.28:385][918]LogTemp: Display: G2 KS-03 glass hero=2
+[2026.12.24-17.38.28:899][942]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.40:383][488]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.39.00:587][454]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.39.00:587][454]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.39.01:194][483]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.39.02:724][555]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.39.03:019][569]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.39.03:531][593]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.39.03:549][594]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.39.03:814][607]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.39.12:283][  9]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.39.12:622][ 25]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.14:461][113]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.15:142][145]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.15:804][176]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.16:256][198]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.16:256][198]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.17:570][260]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=2 step=49 time=89.44 result=OK
+
+Standalone-G2-1-H3-0.log
+[2026.12.24-17.37.45:265][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.45:280][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.47:108][106]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.47:108][106]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.47:125][107]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.47:125][107]LogTemp: Display: G2 KS-01 roster=8 level=1
+[2026.12.24-17.37.47:777][136]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.54:242][441]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.37.54:534][454]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:551][456]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:568][456]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:596][457]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:613][459]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:632][460]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:660][461]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:675][461]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:691][462]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:720][463]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:737][464]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:753][465]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:783][466]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:799][467]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:816][468]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:847][470]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:862][470]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:891][471]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:908][472]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:924][473]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:953][474]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:970][475]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.54:987][476]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:016][477]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:032][478]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:049][479]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:078][480]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:096][482]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:125][482]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:142][483]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:171][484]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:188][485]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:204][486]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:233][488]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:250][488]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:267][489]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:296][490]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:312][491]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:329][492]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:357][493]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:374][494]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:391][495]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:419][496]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:436][497]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:452][498]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:481][499]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:498][500]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:514][501]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:543][502]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:560][503]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.55:577][504]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.58:762][657]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.37.58:762][657]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.37.58:869][662]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.37.59:336][684]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.37.59:336][684]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.37.59:694][701]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.08:754][126]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.11:194][241]LogTemp: Display: G2 event ОК-03
+[2026.12.24-17.38.25:568][909]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.25:568][909]LogTemp: Display: G2 KS-03 glass hero=3
+[2026.12.24-17.38.26:068][933]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.37:588][479]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.38.57:770][444]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.38.57:770][444]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.38.58:374][472]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.39.00:527][575]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.39.00:821][589]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.39.01:333][613]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.39.01:363][614]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.39.01:640][627]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.39.10:138][ 35]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.39.10:460][ 50]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.12:311][137]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.12:995][170]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.13:658][201]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.14:120][223]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.14:120][223]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.15:436][285]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=3 step=49 time=90.14 result=OK
+
+Standalone-G2-2-H0-0.log
+[2026.12.24-17.38.06:007][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.06:019][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.08:133][123]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.10:122][215]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.10:122][215]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.10:760][244]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.10:760][244]LogTemp: Display: G2 KS-01 roster=3 level=1
+[2026.12.24-17.38.11:038][257]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.22:302][770]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.38.22:584][783]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:613][784]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.38.22:613][784]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.38.22:613][784]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:633][785]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:661][786]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:678][788]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:707][788]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:723][789]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:740][790]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:772][791]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:788][793]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:817][793]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:833][794]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:849][795]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:878][796]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:894][797]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:911][798]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:940][799]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:956][800]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.22:973][801]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:002][802]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:018][803]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:049][804]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:066][806]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:081][806]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:111][807]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:127][808]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:144][809]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:173][810]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:190][811]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:207][812]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:236][813]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:253][815]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:286][816]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:301][816]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:329][817]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:346][818]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:375][819]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:392][820]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:408][821]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:438][822]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:454][823]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:486][825]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:500][825]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:518][826]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:547][827]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:564][828]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:593][829]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:609][830]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.23:626][831]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.38.26:892][982]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.38.27:341][  3]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.38.27:341][  3]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.38.27:699][ 20]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.36:798][444]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.40:632][624]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.49:407][ 42]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.49:407][ 42]LogTemp: Display: G2 KS-03 glass hero=0
+[2026.12.24-17.38.49:935][ 66]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.39.01:396][606]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.39.21:617][565]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.39.21:617][565]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.39.22:234][594]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.39.22:528][608]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.39.22:822][622]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.39.23:055][633]LogTemp: Display: G2 event КО-01
+[2026.12.24-17.39.23:333][646]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.39.23:350][647]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.39.23:626][660]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.39.32:180][ 67]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.39.32:502][ 82]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.35:053][204]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.35:053][204]LogTemp: Display: G1CHECK OK G2 chapter waits for last guest
+[2026.12.24-17.39.35:053][204]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.35:715][236]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.36:177][258]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.36:177][258]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.37:478][321]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=0 step=49 time=89.35 result=OK
+
+Standalone-G2-2-H0-1.log
+[2026.12.24-17.38.08:188][  9]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.10:710][150]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.10:710][150]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.11:364][180]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.26:921][897]LogTemp: Display: G1CHECK OK G2 client gate registered
+[2026.12.24-17.39.36:193][186]LogTemp: Display: G1CHECK OK G2 client restored original hero and private notes
+[2026.12.24-17.39.36:193][186]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=7 time=87.31 result=OK
+
+Standalone-G2-2-H0-rejoin-0.log
+[2026.12.24-17.37.19:185][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.19:198][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.21:716][119]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.23:684][212]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.23:684][212]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:321][242]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.24:321][242]LogTemp: Display: G2 KS-01 roster=3 level=1
+[2026.12.24-17.37.24:588][255]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.35:808][786]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.37.36:102][800]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:119][801]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.37.36:119][801]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.37.36:119][801]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:149][802]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:165][803]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:182][804]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:212][805]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:228][806]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:258][807]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:275][808]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:305][809]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:321][810]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:338][811]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:367][812]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:383][813]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:413][814]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:430][815]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:446][816]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:476][817]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:492][818]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:509][819]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:538][820]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:554][821]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:571][822]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:600][823]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:617][824]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:633][825]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:662][826]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:679][827]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:696][828]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:725][829]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:742][830]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:758][831]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:787][832]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:804][833]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:834][834]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:850][835]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:867][836]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:896][837]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:913][838]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:929][839]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:958][840]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:975][841]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.36:991][842]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:020][843]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:037][844]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:053][845]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:082][846]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:099][847]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:115][848]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.37:145][849]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.40:410][  6]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.37.44:763][211]LogTemp: Display: G2 joined guest=1 campaignRoster=3
+[2026.12.24-17.37.45:260][234]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.37.45:260][234]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.37.45:633][251]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.37.54:722][673]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.37.58:607][858]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.06:919][241]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.06:919][241]LogTemp: Display: G2 KS-03 glass hero=0
+[2026.12.24-17.38.07:446][265]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.18:918][795]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.38.39:127][726]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.38.39:127][726]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.38.39:746][756]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.38.40:042][769]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.38.40:336][783]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.38.40:570][794]LogTemp: Display: G2 event КО-01
+[2026.12.24-17.38.40:849][807]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.38.40:866][808]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.38.41:144][821]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.38.49:655][225]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.38.49:951][239]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.38.52:480][359]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.38.52:480][359]LogTemp: Display: G1CHECK OK G2 chapter waits for last guest
+[2026.12.24-17.38.52:480][359]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.38.53:146][390]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.38.53:609][412]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.38.53:609][412]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.38.54:926][474]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=0 step=49 time=93.21 result=OK
+
+Standalone-G2-2-H0-rejoin-1-return.log
+[2026.12.24-17.37.44:827][  8]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.44:829][  8]LogTemp: Display: G1CHECK OK G2 original guest returned to same hero with active pass and light
+[2026.12.24-17.38.53:610][253]LogTemp: Display: G1CHECK OK G2 client restored original hero and private notes
+[2026.12.24-17.38.53:610][253]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=7 time=68.81 result=OK
+
+Standalone-G2-2-H0-rejoin-1.log
+[2026.12.24-17.37.21:767][  7]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.24:259][143]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.24:259][143]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:927][175]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.40:423][911]LogTemp: Display: G1CHECK OK G2 client gate registered
+[2026.12.24-17.37.40:423][911]LogTemp: Display: G2 QA returning guest leaves
+[2026.12.24-17.37.40:423][911]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=6 time=17.97 result=OK
+
+Standalone-G2-4-H0-0.log
+[2026.12.24-17.37.31:340][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.31:352][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.33:708][135]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.33:770][138]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.37.33:771][138]LogTemp: Display: G2 joined guest=3 campaignRoster=0
+[2026.12.24-17.37.35:747][230]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.35:747][230]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.36:367][258]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.36:367][258]LogTemp: Display: G2 KS-01 roster=15 level=1
+[2026.12.24-17.37.36:618][270]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.47:934][792]LogTemp: Display: G1CHECK OK G2 wall reply optional
+[2026.12.24-17.37.48:228][805]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:245][806]LogTemp: Display: G2 event КС-02
+[2026.12.24-17.37.48:245][806]LogTemp: Display: G2 KS-02 foyer
+[2026.12.24-17.37.48:245][806]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:276][807]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:292][808]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:322][809]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:339][810]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:369][811]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:385][812]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:415][813]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:431][814]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:461][815]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:478][816]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:508][817]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:525][818]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:541][819]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:570][820]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:587][821]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:616][822]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:633][823]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:663][824]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:680][825]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:710][826]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:726][827]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:743][828]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:772][829]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:789][830]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:817][831]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:834][832]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:851][833]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:880][834]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:897][835]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:927][836]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:943][837]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:973][838]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.48:990][839]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:020][840]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:037][841]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:053][842]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:082][843]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:098][844]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:128][845]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:145][846]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:162][847]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:190][848]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:208][849]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:237][850]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:254][851]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.49:270][852]LogTemp: Display: G1CHECK OK G2 each guest presented a pass
+[2026.12.24-17.37.52:548][  3]LogTemp: Display: G2 event ОК-01
+[2026.12.24-17.37.52:997][ 23]LogTemp: Display: G1CHECK OK G2 quiet interval prevents early events
+[2026.12.24-17.37.52:997][ 23]LogTemp: Display: G1CHECK OK G2 physical gate and first foyer entry
+[2026.12.24-17.37.53:356][ 40]LogTemp: Display: G1CHECK OK G2 chest light input
+[2026.12.24-17.38.02:398][458]LogTemp: Display: G1CHECK OK G2 single battery pickup
+[2026.12.24-17.38.06:267][632]LogTemp: Display: G1CHECK OK G2 newspaper flipped and read
+[2026.12.24-17.38.15:034][ 27]LogTemp: Display: G2 event КС-03
+[2026.12.24-17.38.15:034][ 27]LogTemp: Display: G2 KS-03 glass hero=0
+[2026.12.24-17.38.15:545][ 49]LogTemp: Display: G1CHECK OK G2 KS-03 camera assigned to one hero
+[2026.12.24-17.38.27:016][563]LogTemp: Display: G1CHECK OK G2 early console locked
+[2026.12.24-17.38.47:248][503]LogTemp: Display: G1CHECK OK G2 only actual story triggers recorded
+[2026.12.24-17.38.47:248][503]LogTemp: Display: G1CHECK OK G2 clue never required
+[2026.12.24-17.38.47:855][532]LogTemp: Display: G1CHECK OK G2 chapter save verified
+[2026.12.24-17.38.48:135][545]LogTemp: Display: G1CHECK OK G2 restored scene, hero and item
+[2026.12.24-17.38.48:444][559]LogTemp: Display: G1CHECK OK G2 camera six activated
+[2026.12.24-17.38.48:678][570]LogTemp: Display: G2 event КО-01
+[2026.12.24-17.38.48:957][583]LogTemp: Display: G1CHECK OK G2 three marks and latch
+[2026.12.24-17.38.48:973][584]LogTemp: Display: G2 event ОК-04
+[2026.12.24-17.38.49:251][597]LogTemp: Display: G1CHECK OK G2 overlay before KS-04
+[2026.12.24-17.38.57:742][987]LogTemp: Display: G2 event КС-04
+[2026.12.24-17.38.58:082][  3]LogTemp: Display: G1CHECK OK G2 KS-04 separate approach
+[2026.12.24-17.39.00:603][119]LogTemp: Display: G1CHECK OK G2 physical door opens
+[2026.12.24-17.39.00:603][119]LogTemp: Display: G1CHECK OK G2 chapter waits for last guest
+[2026.12.24-17.39.00:603][119]LogTemp: Display: G2 event ПР-01
+[2026.12.24-17.39.01:270][149]LogTemp: Display: G1CHECK OK G2 transition checkpoint
+[2026.12.24-17.39.01:735][171]LogTemp: Display: G1CHECK OK G2 event history restored after crossing
+[2026.12.24-17.39.01:735][171]LogTemp: Display: G1CHECK OK G2 chapter reload beyond threshold
+[2026.12.24-17.39.03:050][234]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=0 step=49 time=89.28 result=OK
+
+Standalone-G2-4-H0-1.log
+[2026.12.24-17.37.33:751][  8]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.36:258][146]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.36:258][146]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.36:927][178]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.52:578][915]LogTemp: Display: G1CHECK OK G2 client gate registered
+[2026.12.24-17.39.01:736][154]LogTemp: Display: G1CHECK OK G2 client restored original hero and private notes
+[2026.12.24-17.39.01:736][154]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=1 step=7 time=87.28 result=OK
+
+Standalone-G2-4-H0-2.log
+[2026.12.24-17.37.33:851][ 11]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.35:760][120]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.35:760][120]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.36:430][151]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.52:609][914]LogTemp: Display: G1CHECK OK G2 client gate registered
+[2026.12.24-17.39.01:751][148]LogTemp: Display: G1CHECK OK G2 client restored original hero and private notes
+[2026.12.24-17.39.01:751][148]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=2 step=7 time=87.93 result=OK
+
+Standalone-G2-4-H0-3.log
+[2026.12.24-17.37.33:862][ 11]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.36:321][146]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.36:321][146]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.36:991][178]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.52:593][912]LogTemp: Display: G1CHECK OK G2 client gate registered
+[2026.12.24-17.39.01:736][152]LogTemp: Display: G1CHECK OK G2 client restored original hero and private notes
+[2026.12.24-17.39.01:736][152]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=3 step=7 time=87.22 result=OK
+
+Standalone-G1-1-render-0.log
+[2026.12.24-17.38.54:025][490]LogTemp: Display: G1CHECK OK distinct player seats
+[2026.12.24-17.38.54:025][490]LogTemp: Display: G1CHECK OK spawn and solid wall
+[2026.12.24-17.38.54:025][490]LogTemp: Display: G1CHECK OK Blueprint post active
+[2026.12.24-17.38.54:025][490]LogTemp: Display: G1CHECK OK inspection without penalty
+[2026.12.24-17.38.54:025][490]LogTemp: Display: G1CHECK OK side wall has no open prompt
+[2026.12.24-17.38.54:026][490]LogTemp: Display: G1CHECK OK two wall touches without KS-04
+[2026.12.24-17.38.54:026][490]LogTemp: Display: G1CHECK OK operator selects 6
+[2026.12.24-17.38.54:026][490]LogTemp: Display: G1CHECK OK duplicate request ignored
+[2026.12.24-17.38.55:530][557]LogTemp: Display: G1CHECK OK expired lease rejected
+[2026.12.24-17.38.55:530][557]LogTemp: Display: G1CHECK OK three failures, hint held
+[2026.12.24-17.38.55:532][557]LogTemp: Display: G1CHECK OK handle hint and moon only
+[2026.12.24-17.38.55:533][557]LogTemp: Display: G1CHECK OK all marks require latch
+[2026.12.24-17.38.55:534][557]LogTemp: Display: G1CHECK OK save latched frame
+[2026.12.24-17.38.57:058][623]LogTemp: Display: G1CHECK OK asynchronous save read back
+[2026.12.24-17.38.57:058][623]LogTemp: Display: G1CHECK OK layer without KS-04, door shut
+[2026.12.24-17.38.57:059][623]LogTemp: Display: G1CHECK OK injected write failure produces no success
+[2026.12.24-17.38.57:059][623]LogTemp: Display: G1CHECK OK load before layer
+[2026.12.24-17.38.57:060][623]LogTemp: Display: G1CHECK OK unattended layer
+[2026.12.24-17.38.58:559][690]LogTemp: Display: G1CHECK OK KS-04 on approach
+[2026.12.24-17.38.58:560][690]LogTemp: Display: G1CHECK OK immediate open, no duplicate
+[2026.12.24-17.38.58:561][690]LogTemp: Display: G1CHECK OK rapid relayer cannot resume KS-04
+[2026.12.24-17.38.58:562][690]LogTemp: Display: G1CHECK OK save after opening
+[2026.12.24-17.39.00:060][757]LogTemp: Display: G1CHECK OK open leaf keeps side collision
+[2026.12.24-17.39.00:060][757]LogTemp: Display: G1CHECK OK no second archive on late approach
+[2026.12.24-17.39.00:060][757]LogTemp: Display: G1CHECK OK occupied threshold blocks save and load
+[2026.12.24-17.39.00:060][757]LogTemp: Display: G1CHECK OK delayed shutoff
+[2026.12.24-17.39.01:562][826]LogTemp: Display: G1CHECK OK clear threshold closes, latch retained
+[2026.12.24-17.39.01:562][826]LogTemp: Display: G1CHECK OK load restores open door
+[2026.12.24-17.39.03:081][897]LogTemp: Display: G1CHECK OK group crossing and return available
+[2026.12.24-17.39.04:584][968]LogTemp: Display: G1CHECK OK return keeps checkpoint
+[2026.12.24-17.39.04:585][968]LogTemp: Display: G1CHECK OK safe chapter load position
+[2026.12.24-17.39.05:063][990]LogTemp: Display: G1CHECK OK camera faces return route after viewport update
+[2026.12.24-17.39.05:064][990]LogTemp: Display: G1CHECK OK corrupt newest QA generation falls back to last verified state
+[2026.12.24-17.39.05:065][990]LogTemp: Display: G1CHECK OK schema 1 QA checkpoint read without repeating archive
+[2026.12.24-17.39.08:066][125]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.11:229][272]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.12:994][354]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.15:019][449]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.16:887][536]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.18:639][619]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.21:771][765]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.23:520][848]LogTemp: Display: G1CHECK OK walk waypoint on floor
+[2026.12.24-17.39.23:520][848]LogTemp: Display: G1CHECK OK walk from desk via doorway and back
+[2026.12.24-17.39.23:520][848]LogTemp: Display: G1CHECK FINISH party=1 authority=1 result=OK
+
+Standalone-Range-G1-1-render-0.log
+[2026.12.24-17.38.25:128][ 11]LogTemp: Display: G1CHECK OK one holder, mixed chambers, six rounds
+[2026.12.24-17.38.26:751][ 31]LogTemp: Display: G1CHECK OK aim input
+[2026.12.24-17.38.27:310][ 41]LogTemp: Display: G1CHECK OK slug flight, gravity, swept hit and swing
+[2026.12.24-17.38.28:027][ 68]LogTemp: Display: G1CHECK OK nine separate impacts
+[2026.12.24-17.38.28:634][ 93]LogTemp: Display: G1CHECK OK empty chambers retained
+[2026.12.24-17.38.29:197][119]LogTemp: Display: G1CHECK OK no automatic reload
+[2026.12.24-17.38.30:392][173]LogTemp: Display: G1CHECK OK manual load with breech open
+[2026.12.24-17.38.30:768][191]LogTemp: Display: G1CHECK OK extraction restores same shell
+[2026.12.24-17.38.32:071][248]LogTemp: Display: G1CHECK OK manual selection and mixed reload
+[2026.12.24-17.38.33:704][318]LogTemp: Display: G1CHECK OK drop within reach
+[2026.12.24-17.38.34:265][344]LogTemp: Display: G1CHECK OK pickup preserves chambers
+[2026.12.24-17.38.35:137][384]LogTemp: Display: G1CHECK OK second buckshot stops at wall
+[2026.12.24-17.38.35:787][413]LogTemp: Display: G1CHECK OK both second loads consumed
+[2026.12.24-17.38.37:790][503]LogTemp: Display: G1CHECK OK last two cartridges in chambers, none in reserve
+[2026.12.24-17.38.40:227][615]LogTemp: Display: G1CHECK OK all six used, no seventh shot, thirty projectile collisions
+[2026.12.24-17.38.40:788][642]LogTemp: Display: G1CHECK OK new training series
+[2026.12.24-17.38.40:788][642]LogTemp: Display: G1CHECK FINISH range party=1 authority=1 step=35 fired=30 blocked=30 hits=0 drop=2.197 result=OK
+
+Standalone-Lobby-1-0.log
+[2026.12.24-17.37.35:527][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.35:541][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.37:378][109]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.37:378][109]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.37:395][110]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.37:395][110]LogTemp: Display: G2 KS-01 roster=1 level=1
+[2026.12.24-17.37.38:047][141]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.38:047][141]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.40:066][237]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-2-0.log
+[2026.12.24-17.37.21:981][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.21:998][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.23:825][107]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.23:825][107]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.23:854][108]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.23:854][108]LogTemp: Display: G2 KS-01 roster=2 level=1
+[2026.12.24-17.37.24:507][139]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.24:507][139]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.26:527][236]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=1 step=5 time=4.51 result=OK
+
+Standalone-Lobby-3-0.log
+[2026.12.24-17.37.42:462][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.42:473][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.44:964][141]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.46:812][228]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.46:812][228]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.47:264][249]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.37.47:281][250]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.47:281][250]LogTemp: Display: G2 KS-01 roster=3 level=1
+[2026.12.24-17.37.47:545][262]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.47:545][262]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.49:485][354]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=0 step=5 time=4.52 result=OK
+
+Standalone-Lobby-3-1.log
+[2026.12.24-17.37.45:015][ 10]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.46:845][115]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.46:845][116]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.47:528][145]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.47:528][145]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.48:540][193]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=5 time=3.51 result=OK
+
+Standalone-Lobby-4-0.log
+[2026.12.24-17.37.28:779][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.28:790][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.30:610][109]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.30:610][109]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.30:627][110]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.30:627][110]LogTemp: Display: G2 KS-01 roster=4 level=1
+[2026.12.24-17.37.31:266][141]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.31:266][141]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.33:333][239]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=2 step=5 time=4.52 result=OK
+
+Standalone-Lobby-5-0.log
+[2026.12.24-17.37.52:858][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.52:871][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.55:127][127]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.56:943][215]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.56:943][215]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.57:395][236]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.37.57:425][237]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.57:425][237]LogTemp: Display: G2 KS-01 roster=5 level=1
+[2026.12.24-17.37.57:689][250]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.57:689][250]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.59:632][343]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-5-1.log
+[2026.12.24-17.37.55:173][  9]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.56:958][112]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.56:959][112]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.57:613][144]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.57:613][144]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.58:637][193]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=2 step=5 time=3.51 result=OK
+
+Standalone-Lobby-6-0.log
+[2026.12.24-17.37.36:041][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.36:053][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.38:109][119]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.40:068][214]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.40:068][214]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.40:689][244]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.37.40:718][245]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.40:718][245]LogTemp: Display: G2 KS-01 roster=6 level=1
+[2026.12.24-17.37.40:983][258]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.40:983][258]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.42:631][337]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=5 time=4.52 result=OK
+
+Standalone-Lobby-6-1.log
+[2026.12.24-17.37.38:140][  8]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.40:656][150]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.40:656][150]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.41:310][182]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.41:310][182]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.42:335][231]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=2 step=5 time=3.51 result=OK
+
+Standalone-Lobby-7-0.log
+[2026.12.24-17.38.01:829][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.01:840][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.04:138][130]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.04:186][132]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.38.06:158][224]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.06:158][224]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.06:747][251]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.06:764][252]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.06:764][252]LogTemp: Display: G2 KS-01 roster=7 level=1
+[2026.12.24-17.38.07:058][266]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.07:058][266]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.08:692][342]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-7-1.log
+[2026.12.24-17.38.04:177][  7]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.06:687][146]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.06:687][146]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.07:352][177]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.07:352][177]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.08:380][226]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=1 step=5 time=3.51 result=OK
+
+Standalone-Lobby-7-2.log
+[2026.12.24-17.38.04:293][ 13]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.06:716][146]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.06:717][146]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.07:370][177]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.07:370][177]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.08:412][226]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=2 step=5 time=3.51 result=OK
+
+Standalone-Lobby-8-0.log
+[2026.12.24-17.37.45:336][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.45:351][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.47:201][106]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.47:201][106]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.47:218][107]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.47:218][107]LogTemp: Display: G2 KS-01 roster=8 level=1
+[2026.12.24-17.37.47:855][137]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.47:855][137]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.49:875][233]LogTemp: Display: G1CHECK FINISH chapter n=1 hero=3 step=5 time=4.50 result=OK
+
+Standalone-Lobby-9-0.log
+[2026.12.24-17.38.10:974][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.10:986][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.13:388][134]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.15:204][218]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.15:204][218]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.15:656][239]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.15:686][240]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.15:686][240]LogTemp: Display: G2 KS-01 roster=9 level=1
+[2026.12.24-17.38.15:949][252]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.15:949][252]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.17:892][344]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-9-1.log
+[2026.12.24-17.38.13:435][ 10]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.15:252][113]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.15:252][113]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.15:920][144]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.15:920][144]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.16:976][194]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=3 step=5 time=3.52 result=OK
+
+Standalone-Lobby-10-0.log
+[2026.12.24-17.37.52:261][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.52:275][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.54:473][125]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.56:461][220]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.56:461][220]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.57:069][249]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.37.57:098][250]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.57:098][250]LogTemp: Display: G2 KS-01 roster=10 level=1
+[2026.12.24-17.37.57:363][263]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.57:363][263]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.58:980][341]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=1 step=5 time=4.51 result=OK
+
+Standalone-Lobby-10-1.log
+[2026.12.24-17.37.54:511][  8]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.57:036][148]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.57:036][148]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.57:690][180]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.57:690][180]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.58:713][229]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=3 step=5 time=3.50 result=OK
+
+Standalone-Lobby-11-0.log
+[2026.12.24-17.38.20:085][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.20:099][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.22:445][132]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.38.22:445][132]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.24:262][216]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.24:262][216]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.24:714][235]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.24:743][236]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.24:744][236]LogTemp: Display: G2 KS-01 roster=11 level=1
+[2026.12.24-17.38.25:009][249]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.25:009][249]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.26:953][339]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-11-1.log
+[2026.12.24-17.38.22:510][ 11]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.24:340][117]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.24:340][117]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.25:008][146]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.25:008][146]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.26:005][191]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=1 step=5 time=3.51 result=OK
+
+Standalone-Lobby-11-2.log
+[2026.12.24-17.38.22:511][ 11]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.24:325][116]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.24:326][116]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.25:008][147]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.25:008][147]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.26:003][193]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=3 step=5 time=3.50 result=OK
+
+Standalone-Lobby-12-0.log
+[2026.12.24-17.38.01:336][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.01:348][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.03:516][125]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.05:492][217]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.05:492][217]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.06:113][246]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.06:142][247]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.06:142][247]LogTemp: Display: G2 KS-01 roster=12 level=1
+[2026.12.24-17.38.06:407][260]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.06:407][260]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.08:021][335]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=2 step=5 time=4.51 result=OK
+
+Standalone-Lobby-12-1.log
+[2026.12.24-17.38.03:552][  7]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.06:066][147]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.06:066][147]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.06:746][179]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.06:746][179]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.07:772][227]LogTemp: Display: G1CHECK FINISH chapter n=2 hero=3 step=5 time=3.53 result=OK
+
+Standalone-Lobby-13-0.log
+[2026.12.24-17.38.29:109][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.29:121][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.31:517][138]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.31:544][139]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.38.33:488][230]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.33:488][230]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.34:125][260]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.34:141][261]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.34:141][261]LogTemp: Display: G2 KS-01 roster=13 level=1
+[2026.12.24-17.38.34:419][273]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.34:419][273]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.36:050][348]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=0 step=5 time=4.51 result=OK
+
+Standalone-Lobby-13-1.log
+[2026.12.24-17.38.31:576][ 10]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.34:092][149]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.34:093][149]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.34:762][181]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.34:762][181]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.35:756][227]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=2 step=5 time=3.50 result=OK
+
+Standalone-Lobby-13-2.log
+[2026.12.24-17.38.31:576][  8]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.33:502][119]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.33:503][119]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.34:157][150]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.34:157][150]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.35:137][195]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=3 step=5 time=3.51 result=OK
+
+Standalone-Lobby-14-0.log
+[2026.12.24-17.38.10:476][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.38.10:488][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.12:905][135]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.38.12:906][135]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.38.14:880][225]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.14:880][225]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.15:483][253]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.38.15:501][254]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.38.15:501][254]LogTemp: Display: G2 KS-01 roster=14 level=1
+[2026.12.24-17.38.15:779][267]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.15:779][267]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.17:411][342]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=1 step=5 time=4.51 result=OK
+
+Standalone-Lobby-14-1.log
+[2026.12.24-17.38.12:946][  7]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.15:453][142]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.15:453][142]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.16:135][174]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.16:135][174]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.17:145][221]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=2 step=5 time=3.51 result=OK
+
+Standalone-Lobby-14-2.log
+[2026.12.24-17.38.12:949][  7]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.38.15:452][142]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.38.15:453][142]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.38.16:136][174]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.38.16:136][174]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.38.17:147][222]LogTemp: Display: G1CHECK FINISH chapter n=3 hero=3 step=5 time=3.51 result=OK
+
+Standalone-Lobby-15-0.log
+[2026.12.24-17.37.19:181][  0]LogTemp: Display: G2 joined guest=0 campaignRoster=0
+[2026.12.24-17.37.19:194][  0]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.21:696][140]LogTemp: Display: G2 joined guest=2 campaignRoster=0
+[2026.12.24-17.37.21:743][142]LogTemp: Display: G2 joined guest=1 campaignRoster=0
+[2026.12.24-17.37.21:772][143]LogTemp: Display: G2 joined guest=3 campaignRoster=0
+[2026.12.24-17.37.23:746][236]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.23:746][236]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:338][263]LogTemp: Display: G1CHECK OK G2 duplicate hero refused
+[2026.12.24-17.37.24:367][264]LogTemp: Display: G2 event КС-01
+[2026.12.24-17.37.24:367][264]LogTemp: Display: G2 KS-01 roster=15 level=1
+[2026.12.24-17.37.24:633][277]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.24:633][277]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 no draw during first 90 seconds
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 failed draw cannot be repeated
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G2 event ДС-01
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 probability boundary, visible to initiator, chapter cap
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 failed draw cannot be repeated
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G2 event ДС-02
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 probability boundary, visible to initiator, chapter cap
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 failed draw cannot be repeated
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G2 event ДС-03
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 probability boundary, visible to initiator, chapter cap
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 failed draw cannot be repeated
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G2 event ДС-04
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G1CHECK OK G2 probability boundary, visible to initiator, chapter cap
+[2026.12.24-17.37.30:443][549]LogTemp: Display: G2 event ДС-02
+[2026.12.24-17.37.31:454][597]LogTemp: Display: G2 event ДС-03
+[2026.12.24-17.37.32:773][660]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=0 step=7 time=11.00 result=OK
+
+Standalone-Lobby-15-1.log
+[2026.12.24-17.37.21:842][ 12]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.24:305][144]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.24:305][144]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:989][177]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.24:989][177]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.30:458][438]LogTemp: Display: G1CHECK OK G2 other hero's personal event not delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK OK G2 shared page effect delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=1 step=6 time=8.96 result=OK
+
+Standalone-Lobby-15-2.log
+[2026.12.24-17.37.21:751][  6]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.24:258][142]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.24:258][142]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:944][175]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.24:944][175]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.30:458][438]LogTemp: Display: G1CHECK OK G2 other hero's personal event not delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK OK G2 shared page effect delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=2 step=6 time=9.01 result=OK
+
+Standalone-Lobby-15-3.log
+[2026.12.24-17.37.21:855][ 12]LogTemp: Display: G2 registry ids=137
+[2026.12.24-17.37.23:763][119]LogTemp: Display: G1CHECK OK G2 137 approved IDs, probabilities parsed
+[2026.12.24-17.37.23:763][119]LogTemp: Display: G1CHECK OK G2 lobby hero selection
+[2026.12.24-17.37.24:416][150]LogTemp: Display: G1CHECK OK G2 requested roster fixed on peer
+[2026.12.24-17.37.24:416][150]LogTemp: Display: G1CHECK OK G2 KS-01 input lock and roster
+[2026.12.24-17.37.30:458][438]LogTemp: Display: G1CHECK OK G2 other hero's personal event not delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK OK G2 shared page effect delivered
+[2026.12.24-17.37.31:470][486]LogTemp: Display: G1CHECK FINISH chapter n=4 hero=3 step=6 time=9.60 result=OK
